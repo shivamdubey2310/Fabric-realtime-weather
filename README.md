@@ -10,6 +10,8 @@ The goal is to demonstrate how Fabric’s unified ecosystem can handle streaming
 The pipeline continuously fetches **live weather data** and processes it through Microsoft Fabric services to deliver **instant insights and automated temperature alerts**.
 A real-time dashboard visualizes key metrics, enabling fast monitoring and actionable decision-making.
 
+![Architecture diagram](Fabric_realtime.png)
+
 ---
 
 ## 🧩 **Architecture Components & Their Roles**
